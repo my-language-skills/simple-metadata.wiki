@@ -11,3 +11,15 @@ Once installed, click _Activate Plugin_.
 You will now have a menu item label metadata near the bottom of the admin menu in WordPress.
 
 You will also be presented with a notice that says you should configure the Restrict Content Pro settings. Click this link and proceed to _Setting Up Simple Metadata_.
+
+# Installing through FTP
+
+ To upload Simple Metadata through FTP, first connect to your website using your favorite FTP program. If you are not familiar with FTP programs, I recommend  Filezilla.
+
+If you do not have the FTP connection info for your website, it can be obtained from your hosting company's control panel for your website.
+
+Before connecting to your site's FTP, download the .zip file for Simple Metadata from your purchase receipt and extract its contents. This will leave you with a folder called simple-metadata.
+
+Once you are connected to your site via FTP, navigate to the wp-content/plugins/ directory and upload the simple-metadata folder. The final folder path will be wp-content/plugins/simple-metadata.
+
+Once the folder is uploaded, log into your WordPress site, navigate to Plugins, locate Simple Metadata and click Activate Plugin.
