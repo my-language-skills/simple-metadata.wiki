@@ -1,10 +1,12 @@
-# Post types and properties
+In Posts, we use the main class Article (chapter in a PB installation) for the description of the posts. It can be specified by the subclasses of Article.
 
-[Post settings](/doc/doc-conf-post.md).
+Simple Metadata will use the available properties from the selected class and inherits the available properties from both parent types (Thing and CreativeWork)
 
-## Article
+After the activation of Post Types at [site settings](), Post uses Article or subclasses Properties for the description. At Post Type box, Article can be change and to use one of the subclasses.
 
-Apart from all the properties from _CreativeWork_ and _Thing_ that the [Article](https://schema.org/Article "https://schema.org/Article") Type inherit, they also possess three extra properties:
+Cl## asses properties
+
+A Post can be identified by the following three [Article](https://schema.org/Article "https://schema.org/Article") properties:
 
 | ID  | From    | Property           | Description                                                                     |
 | --- | ------- | ------------------ | ------------------------------------------------------------------------------- |
@@ -12,43 +14,28 @@ Apart from all the properties from _CreativeWork_ and _Thing_ that the [Article]
 | A32 | WP-Core | **articleSection** | Articles may belong to one or more 'categories' such as Sports, Lifestyle, etc. |
 | A33 | WP-Core | **wordCount**      | The number of words in the text of the Post.                                    |
 
-Article is a parent type with several child types:
+Article is a parent class and it can be specified by the most important subclasses:
 
-### AdvertiserContentArticle
+* [AdvertiserContentArticle](https://schema.org/AdvertiserContentArticle "https://schema.org/AdvertiserContentArticle") class inherits the available properties from Article.
 
-[AdvertiserContentArticle](https://schema.org/AdvertiserContentArticle "https://schema.org/AdvertiserContentArticle") type uses the related properties from the Article type.
+* [Report](https://schema.org/Report "https://schema.org/Report") class inherits the available properties from Article.
 
-### Report
+* [SatiricalArticle](https://schema.org/SatiricalArticle "https://schema.org/SatiricalArticle") class inherits the available properties from Article.
 
-[Report](https://schema.org/Report "https://schema.org/Report") type uses the related properties from the Article type.
+* [SocialMediaPosting](https://schema.org/SocialMediaPosting "https://schema.org/SocialMediaPosting") class inherits the available properties from Article.
 
-### SatiricalArticle
+* [BlogPosting](https://schema.org/BlogPosting "https://schema.org/BlogPosting") class inherits the available properties from Article.
 
-[SatiricalArticle](https://schema.org/SatiricalArticle "https://schema.org/SatiricalArticle") type uses the related properties from the Article type.
+* [LiveBlogPosting](https://schema.org/LiveBlogPosting "https://schema.org/LiveBlogPosting") class inherits the available properties from Article.
 
-### SocialMediaPosting
+* [DiscussionForumPosting](https://schema.org/DiscussionForumPosting "https://schema.org/DiscussionForumPosting") class inherits the available properties from Article.
 
-[SocialMediaPosting](https://schema.org/SocialMediaPosting "https://schema.org/SocialMediaPosting") type uses the related properties from the Article type.
+* [TechArticle](https://schema.org/TechArticle "https://schema.org/TechArticle") class inherits the available properties from Article.
 
-### BlogPosting
 
-[BlogPosting](https://schema.org/BlogPosting "https://schema.org/BlogPosting") type uses the related properties from the Article type.
+## Creative Work properties
 
-### LiveBlogPosting
-
-[LiveBlogPosting](https://schema.org/LiveBlogPosting "https://schema.org/LiveBlogPosting") type uses the related properties from the Article type.
-
-### DiscussionForumPosting
-
-[DiscussionForumPosting](https://schema.org/DiscussionForumPosting "https://schema.org/DiscussionForumPosting") type uses the related properties from the Article type.
-
-### TechArticle
-
-[TechArticle](https://schema.org/TechArticle "https://schema.org/TechArticle") type uses the related properties from the Article type.
-
-## General Article properties
-
-The related properties from the [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") type that matters to the project are:
+The available properties from [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") class are:
 
 | ID  | From    | Property                    | Description                                                                                                            |
 | --- | ------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -63,7 +50,7 @@ The related properties from the [Creative Work](https://schema.org/CreativeWork 
 | A26 | WP-Core | **dateModified**            | The date on which the Post was most recently modified.                                                                 |
 | A29 | WP-Core | **thumbnailUrl**            | A thumbnail image relevant to the Post.                                                                                |
 
-The related properties from the [Thing](https://schema.org/Thing "https://schema.org/Thing") type that matters to the project are:
+The available properties from [Thing](https://schema.org/Thing "https://schema.org/Thing") class are:
 
 | ID  | From    | Property | Description                  |
 | --- | ------- | -------- | ---------------------------- |
@@ -72,6 +59,6 @@ The related properties from the [Thing](https://schema.org/Thing "https://schema
 * If no Featured image in the Post, user avatar will be the Post image.
 
 
----
+## PressBooks users
 
-[Readme](//Readme.md)
+In PressBooks installation, Article and subclasses are not available. PressBooks uses [chapter](https://schema.org/Chapter) class with Creative Work properties. Not changes are possible.
