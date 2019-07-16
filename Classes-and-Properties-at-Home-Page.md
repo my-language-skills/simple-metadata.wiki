@@ -10,14 +10,14 @@ Simple Metadata will use the available properties from the selected class and in
 
 ## Creative Work properties
 
-The related properties from the [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") type that matters to the project are:
+The available properties from [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") class are:
 
 | ID   | From    | Property | Description               |
 | --   | ------- | -------- | ------------------------- |
 | A6-0 | WP-Core | language | The language of the site. |
 | --   | --      | --       | --                        |
 
-The related properties from the [Thing](https://schema.org/Thing "https://schema.org/Thing") type that matters to the project are:
+The available properties from [Thing](https://schema.org/Thing "https://schema.org/Thing") class are:
 
 | ID  | From    | Property | Description                       |
 | --- | ------- | -------- | --------------------------------- |
