@@ -6,4 +6,4 @@ Simple Metadata create the metadata from WordPress core fields.
 
 * Post related content will use from Article type and subtypes: **articleBody**, **articleSection**, **wordCount**, **author**, **dateCreated**, **dateModified**, **datePublished**, **editor**, **headline**, **keywords**, **logo**, **publisher**, **thumbnailUrl** and **image** properties.
 
-That metadata works without the requeriment of interaction with the user with the plugin. If more metadata is required, you must install an extension with the specifical required metadata. And to fill the new fields created by the extensions.
+That metadata works without the requeriment of interaction of the autors with the plugin. If more metadata is required, you must install an extension with the specifical required metadata. And to fill the new fields created by the extensions.
