@@ -2,7 +2,7 @@ Simple metadata offers just Home page metadata by activation.
 
 If metadata in public post types are required, they must be activated one by one.
 
-## Front Page
+## Home Page
 Type of Site have two options which allow the configuration of the metadata. Pick the one that describes better the Site :
 * Blog (Selected by default)
 * WebSite
