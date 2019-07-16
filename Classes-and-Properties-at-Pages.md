@@ -1,10 +1,15 @@
-## Page types and properties
+In Pages, we use the main class WebPage for the description of the pages. It can be specified by the subclasses of WebPage.
+
+They can be selected at Page settings page.
+
+Simple Metadata will use the available properties from the selected class and inherits the available properties from both parent types (Thing and CreativeWork)
 
 After the activation of Pages Types at [site settings](/doc-settings-site.md), pages uses WebPage or child Types related Properties. At [Page Type box](/doc/doc-conf-page.md), WebPage can be change and to use one of the child types.
 
-### WebPage
 
-Apart from all the properties from _CreativeWork_ that the [WebPage](https://schema.org/WebPage "https://schema.org/WebPage") Type inherit, they also possess three extra properties:
+## Classes properties
+
+The [WebPage](https://schema.org/WebPage "https://schema.org/WebPage") can be identified by the following three schema.org properties:
 
 | ID  | From    | Property               | Description                                                                                               |
 | --- | ------- | ---------------------- |---------------------------------------------------------------------------------------------------------- |
@@ -14,59 +19,36 @@ Apart from all the properties from _CreativeWork_ that the [WebPage](https://sch
 
 primaryImageOfPage
 
-WebPage is a parent type with several child types:
+WebPage is a parent class and it can be specified by the most important subclasses:
 
-#### AboutPage
+* [AboutPage](https://schema.org/AboutPage "https://schema.org/AboutPage") class inherits the available properties from WebPage.
 
-[AboutPage](https://schema.org/AboutPage "https://schema.org/AboutPage") type uses the related properties from the WebPage type.
+* [CheckoutPage](https://schema.org/CheckoutPage "https://schema.org/CheckoutPage") class inherits the available properties from WebPage.
 
-#### CheckoutPage
+* [CollectionPage](https://schema.org/CollectionPage "https://schema.org/CollectionPage") class inherits the available properties from WebPage.
 
-[CheckoutPage](https://schema.org/CheckoutPage "https://schema.org/CheckoutPage") type uses the related properties from the WebPage type.
+* [ImageGallery](https://schema.org/ImageGallery "https://schema.org/ImageGallery") class inherits the available properties from WebPage.
 
-#### CollectionPage
+* [VideoGallery](https://schema.org/VideoGallery "https://schema.org/VideoGallery") class inherits the available properties from WebPage.
 
-[CollectionPage](https://schema.org/CollectionPage "https://schema.org/CollectionPage") type uses the related properties from the WebPage type.
+* [ContactPage](https://schema.org/ContactPage "https://schema.org/ContactPage") class inherits the available properties from WebPage.
 
-#### ImageGallery
+* [FAQPage](https://schema.org/FAQPage "https://schema.org/FAQPage") class inherits the available properties from WebPage.
 
-[ImageGallery](https://schema.org/ImageGallery "https://schema.org/ImageGallery") type uses the related properties from the WebPage type.
+* [ItemPage](https://schema.org/ItemPage "https://schema.org/ItemPage") class inherits the available properties from WebPage.
 
-#### VideoGallery
+* [MedicalWebPage](https://schema.org/MedicalWebPage "https://schema.org/MedicalWebPage") class inherits the available properties from WebPage.
 
-[VideoGallery](https://schema.org/VideoGallery "https://schema.org/VideoGallery") type uses the related properties from the WebPage type.
+* [ProfilePage](https://schema.org/ProfilePage "https://schema.org/ProfilePage") class inherits the available properties from WebPage.
 
-#### ContactPage
+* [QAPage](https://schema.org/QAPage "https://schema.org/QAPage") class inherits the available properties from WebPage.
 
-[ContactPage](https://schema.org/ContactPage "https://schema.org/ContactPage") type uses the related properties from the WebPage type.
+* [SearchResultsPage](https://schema.org/SearchResultsPage "https://schema.org/SearchResultsPage") class inherits the available properties from WebPage.
 
-#### FAQPage
+## Creative Work properties
 
-[FAQPage](https://schema.org/FAQPage "https://schema.org/FAQPage") type uses the related properties from the WebPage type.
+The available properties from [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") class are:
 
-#### ItemPage
-
-[ItemPage](https://schema.org/ItemPage "https://schema.org/ItemPage") type uses the related properties from the WebPage type.
-
-#### MedicalWebPage
-
-[MedicalWebPage](https://schema.org/MedicalWebPage "https://schema.org/MedicalWebPage") type uses the related properties from the WebPage type.
-
-#### ProfilePage
-
-[ProfilePage](https://schema.org/ProfilePage "https://schema.org/ProfilePage") type uses the related properties from the WebPage type.
-
-#### QAPage
-
-[QAPage](https://schema.org/QAPage "https://schema.org/QAPage") type uses the related properties from the WebPage type.
-
-#### SearchResultsPage
-
-[SearchResultsPage](https://schema.org/SearchResultsPage "https://schema.org/SearchResultsPage") type uses the related properties from the WebPage type.
-
-### General WebPage properties
-
-Related inherit [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") type properties:
 
 | ID  | From    | Property               | Description                             |
 | --- | ------- | ---------------------- | --------------------------------------- |
@@ -82,7 +64,7 @@ Related inherit [Creative Work](https://schema.org/CreativeWork "https://schema.
 
 *(if thumbnailUrl do not exist, gravatar administraor images is taken.)*
 
-Related inherit [Thing](https://schema.org/Thing "https://schema.org/Thing") type properties (_SM do not use Thing properties in the main plugin_):
+The available properties from [Thing](https://schema.org/Thing "https://schema.org/Thing") class are:
 
 | ID | From    | Property | Description |
 | -- | ------- | -------- | ----------- |
