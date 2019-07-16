@@ -1,19 +1,14 @@
-# Site types and properties
+In Home Page, we can use Blog or WebSite class (book in a PB installation). They can be selected at [Site settings page]().
 
-[Site settings](/doc/doc-conf-site.md).
+Simple Metadata will use the available properties from the selected class and inherits the available properties from both parent types (Thing and CreativeWork)
 
-## Blog
+## Classes properties
 
-No properties from [Blog](https://schema.org/Blog "https://schema.org/Blog") type are used.
+* **Blog**: No properties from [Blog](https://schema.org/Blog "https://schema.org/Blog") class are used.
 
-## WebSite
+* **WebSite**: No properties from [WebSite](https://schema.org/WebSite "https://schema.org/WebSite") class are used.
 
-No properties from [WebSite](https://schema.org/WebSite "https://schema.org/WebSite") type are used.
-
-## book
-Book type just in PB installations, where Book type is used by default. Not changes are available.
-
-## General Blog and WebSite properties
+## Creative Work properties
 
 The related properties from the [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") type that matters to the project are:
 
@@ -30,3 +25,6 @@ The related properties from the [Thing](https://schema.org/Thing "https://schema
 | A7  | WP-Core | about    | What the site is about (Tagline). |
 | A34 | WP-Core | URL      | URL of the site.                  |
 | --  | --      | --       | --                                |
+
+## PressBooks users
+In PressBooks installation, Blog and WebSite classes are not available. PressBooks uses **book** class with Creative Work properties. Not changes are possible.
