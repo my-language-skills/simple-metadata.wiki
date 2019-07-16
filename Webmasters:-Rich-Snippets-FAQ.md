@@ -1,5 +1,3 @@
-# Webmasters Rich Snippets FAQ
-
 **Q: Why doesn't my site show rich snippets? I added everything and the test tool shows it's ok.**
 
 A: Google does not guarantee that Rich Snippets will show up for search results from a particular site even if structured data is marked up and can be extracted successfully according to the testing tool. Here are some reasons that marked-up pages might not be shown with Rich Snippets:
