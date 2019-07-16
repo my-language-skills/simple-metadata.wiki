@@ -4,6 +4,7 @@ Welcome to the simple-metadata documentation!
 
 
 Installation
+
 Introduction
 
 
@@ -11,6 +12,7 @@ Introduction
 
 
 Simple Metadata:
+
 * Settings in a Site
 * Settings in a Multisite
 
