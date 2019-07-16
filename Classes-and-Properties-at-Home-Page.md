@@ -1,14 +1,14 @@
-In Home Page, we can use Blog or WebSite class (book in a PB installation). They can be selected at [Site settings page]().
-
 Simple Metadata will use the available properties from the selected class and inherits the available properties from both parent types (Thing and CreativeWork)
 
 ## Classes properties
+
+In Home Page, we can use Blog or WebSite class (book in a PB installation). They can be selected at [Site settings page]().
 
 * **Blog**: No properties from [Blog](https://schema.org/Blog "https://schema.org/Blog") class are used.
 
 * **WebSite**: No properties from [WebSite](https://schema.org/WebSite "https://schema.org/WebSite") class are used.
 
-## Creative Work properties
+### Creative Work properties
 
 The available properties from [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") class are:
 
@@ -16,6 +16,8 @@ The available properties from [Creative Work](https://schema.org/CreativeWork "h
 | --   | ------- | -------- | ------------------------- |
 | A6-0 | WP-Core | language | The language of the site. |
 | --   | --      | --       | --                        |
+
+### Thing properties
 
 The available properties from [Thing](https://schema.org/Thing "https://schema.org/Thing") class are:
 
