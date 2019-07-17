@@ -1,4 +1,4 @@
-After the activation of Post post types at [site settings](https://github.com/doc-settings-site.md) "https://github.com/doc-settings-site.md", Post use the main class Article for the description of the Posts. It can be specified at Post Type box ussing the subclasses of Article.
+After the activation of Post post types at [site settings](https://github.com/doc-settings-site.md "https://github.com/doc-settings-site.md"), Post use the main class Article for the description of the Posts. It can be specified at Post Type box ussing the subclasses of Article.
 
 Simple Metadata will use the available properties from Article class and inherits the available properties from both parent types (Thing and CreativeWork)
 
