@@ -1,4 +1,4 @@
-After the activation at [settings](/doc-settings-site.md), Simple Metadata will create Site Type options in settings > site.
+After the activation of the plugin, Simple Metadata will create Site Type options in settings > site.
 
 Simple Metadata just offer properties from WordPress core fields. If you woud like to extend those properties, you must activate one of the Simple Metadata addons.
 
