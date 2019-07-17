@@ -1,6 +1,6 @@
 After the activation of Post post types at [site settings](/doc-settings-site.md), Simple Metadata will create Post Type options (a new metabox) in Page 
 
-Simple Metadata just offer properties from WordPress core fields. If you woud like to extend those poroperties, you must activate one of the Simple Metadata addons.
+Simple Metadata just offer properties from WordPress core fields. If you woud like to extend those properties, you must activate one of the Simple Metadata addons.
 
 ## Settings - Post Type box
 
