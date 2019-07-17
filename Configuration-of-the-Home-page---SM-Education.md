@@ -16,11 +16,29 @@ Book and Course inherits properties from both parent types (Thing and CreativeWo
 
 The Site can be identified by a collection of 4 schema.org [Properties](/doc/doc-metadata-post.md).
 
-_No further configuration is necessary, all the properties find the values from WordPress._
+### Educational Properties
+
+* Learning Resource Type
+* Educational Use
+* Intended End User Role
+* Age Range
+* Interactivity Type
+* Interactivity Level
+* Difficulty
+* Class Learning Time (hours)
+* Description
+
+### Classification Properties
+
+* ISCED level of education
+* Educational Framework
+* ISCED field of education
+* Educational Level
+* Additional Classification
 
 ## PressBooks users
 
-In PressBooks installations the new metabox is not available. PressBooks uses book class. Not changes are possible.
+In PressBooks installations, some of those properties are not available since they are at allready there. PressBooks uses book class. Not changes are possible.
 
 # Screenshots
 Settings site
