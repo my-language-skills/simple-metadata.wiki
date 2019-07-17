@@ -1,11 +1,6 @@
-In Pages, we use the main class WebPage for the description of the pages. It can be specified by the subclasses of WebPage.
+After the activation of Pages post types at [site settings](/doc-settings-site.md), Pages use the main class WebPage for the description of the pages. It can be specified at [Page Type box](/doc/doc-conf-page.md) ussing the subclasses of WebPage.
 
-They can be selected at Page settings page.
-
-Simple Metadata will use the available properties from the selected class and inherits the available properties from both parent types (Thing and CreativeWork)
-
-After the activation of Pages Types at [site settings](/doc-settings-site.md), pages uses WebPage or child Types related Properties. At [Page Type box](/doc/doc-conf-page.md), WebPage can be change and to use one of the child types.
-
+Simple Metadata will use the available properties from WebPage class and inherits the available properties from both parent types (Thing and CreativeWork)
 
 ## Classes properties
 
@@ -47,7 +42,7 @@ WebPage is a parent class and it can be specified by the most important subclass
 
 ## Creative Work properties
 
-The available properties from [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") class are:
+[Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") class adds the following properties:
 
 
 | ID  | From    | Property               | Description                             |
@@ -64,7 +59,9 @@ The available properties from [Creative Work](https://schema.org/CreativeWork "h
 
 *(if thumbnailUrl do not exist, gravatar administraor images is taken.)*
 
-The available properties from [Thing](https://schema.org/Thing "https://schema.org/Thing") class are:
+## Thing properties
+
+[Thing](https://schema.org/Thing "https://schema.org/Thing") class adds the following properties:
 
 | ID | From    | Property | Description |
 | -- | ------- | -------- | ----------- |
