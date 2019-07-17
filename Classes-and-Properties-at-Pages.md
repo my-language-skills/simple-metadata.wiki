@@ -22,9 +22,9 @@ WebPage is a parent class and it can be specified by the most important subclass
 
 * [CollectionPage](https://schema.org/CollectionPage "https://schema.org/CollectionPage") class inherits the available properties from WebPage.
 
-* [ImageGallery](https://schema.org/ImageGallery "https://schema.org/ImageGallery") class inherits the available properties from WebPage.
+  * [ImageGallery](https://schema.org/ImageGallery "https://schema.org/ImageGallery") class inherits the available properties from WebPage.
 
-* [VideoGallery](https://schema.org/VideoGallery "https://schema.org/VideoGallery") class inherits the available properties from WebPage.
+  * [VideoGallery](https://schema.org/VideoGallery "https://schema.org/VideoGallery") class inherits the available properties from WebPage.
 
 * [ContactPage](https://schema.org/ContactPage "https://schema.org/ContactPage") class inherits the available properties from WebPage.
 
