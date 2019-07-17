@@ -1,10 +1,8 @@
-In Posts, we use the main class Article (chapter in a PB installation) for the description of the posts. It can be specified by the subclasses of Article.
+After the activation of Post post types at [site settings](https://github.com/doc-settings-site.md) "https://github.com/doc-settings-site.md", Post use the main class Article for the description of the Posts. It can be specified at Post Type box ussing the subclasses of Article.
 
-Simple Metadata will use the available properties from the selected class and inherits the available properties from both parent types (Thing and CreativeWork)
+Simple Metadata will use the available properties from Article class and inherits the available properties from both parent types (Thing and CreativeWork)
 
-After the activation of Post Types at [site settings](), Post uses Article or subclasses Properties for the description. At Post Type box, Article can be change and to use one of the subclasses.
-
-Cl## asses properties
+## Classes properties
 
 A Post can be identified by the following three [Article](https://schema.org/Article "https://schema.org/Article") properties:
 
