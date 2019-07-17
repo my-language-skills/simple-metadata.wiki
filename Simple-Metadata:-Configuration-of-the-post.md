@@ -1,10 +1,12 @@
 # Post metadata
 
-If Post metadata is activate at [site settings](/doc-settings-site.md) Simple Metadata will create Post Type options in Page (metabox).
+After the activation of Post post types at [site settings](/doc-settings-site.md), Simple Metadata will create Post Type options (a new metabox) in Page 
 
-## Settings
+Simple Metadata just offer properties from WordPress core fields. If you woud like to extend those poroperties, you must activate one of the Simple Metadata addons.
 
-The top 'type' for the description of the Post, Article, (which is a subtype of Creative Work) is specified In the next level in the hierarchy within 8 schemas:
+## Settings - Post Type box
+
+Post use the main class Article for the description of the Posts. It can be specified at Post Type box ussing the subclasses of Article:
 
 * Article *Activated by default*
   * AdvertiserContentArticle
@@ -18,19 +20,19 @@ The top 'type' for the description of the Post, Article, (which is a subtype of 
     * DiscussionForumPosting
   * TechArticle
 
-PB Uses chapter type (non article properties are used)
-
-_No further configuration is necessary, all the properties find the values from WordPress._
-
-# Post types and properties
+## Post properties
 
 Article is the most generic type available and inherits properties from both parent types (Thing and CreativeWork).
 
 The Post can be identified by a collection of 13 schema.org [Properties](/doc/doc-metadata-post.md).
 
-SM just offer properties from WordPress core fields. If you woud like to extend those poroperties, you must activate one of the Simple Metadata addons.
+_No further configuration is necessary, all the properties find the values from WordPress._
 
-# Screenshots
+## PressBooks users
+
+In PressBooks installations the new metabox is not available. PressBooks uses chapter class. Not changes are possible.
+
+## Screenshots
 
 Settings site
 ![settings-post](/doc/images/settings-post.png)
