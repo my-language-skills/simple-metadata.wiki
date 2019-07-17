@@ -1,4 +1,4 @@
-After the activation of Pages post types at site [settings](/doc-settings-site.md), Simple Metadata Education add-on will extend Site Type options in settings > site.
+After the activation at [settings](/doc-settings-site.md), Simple Metadata Education add-on will extend Site Type options in settings > site.
 
 Simple Metadata Education will extend Simple Metadata with new educational related properties by creating new fields at Site-Meta
 
