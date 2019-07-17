@@ -1,4 +1,4 @@
-After the activation of Pages post types at site settings, Simple Metadata Education add-on will extend Post Type options in settings > site.
+After the activation of Post post types at site settings, Simple Metadata Education add-on will extend Post Type options in settings > site.
 
 Simple Metadata Education will extend Simple Metadata with new educational related properties by creating new fields at Site-Meta
 
