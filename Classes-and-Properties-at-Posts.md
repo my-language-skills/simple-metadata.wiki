@@ -33,7 +33,7 @@ Article is a parent class and it can be specified by the most important subclass
 
 ## Creative Work properties
 
-The available properties from [Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") class are:
+[Creative Work](https://schema.org/CreativeWork "https://schema.org/CreativeWork") class adds the following properties:
 
 | ID  | From    | Property                    | Description                                                                                                            |
 | --- | ------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -48,14 +48,13 @@ The available properties from [Creative Work](https://schema.org/CreativeWork "h
 | A26 | WP-Core | **dateModified**            | The date on which the Post was most recently modified.                                                                 |
 | A29 | WP-Core | **thumbnailUrl**            | A thumbnail image relevant to the Post.                                                                                |
 
-The available properties from [Thing](https://schema.org/Thing "https://schema.org/Thing") class are:
+[Thing](https://schema.org/Thing "https://schema.org/Thing") class adds the following properties:
 
 | ID  | From    | Property | Description                  |
 | --- | ------- | -------- | ---------------------------- |
 | A30  | WP-Core | **image**    | Featured image of the Post*  |
 
 * If no Featured image in the Post, user avatar will be the Post image.
-
 
 ## PressBooks users
 
