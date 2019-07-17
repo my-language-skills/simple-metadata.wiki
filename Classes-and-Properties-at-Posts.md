@@ -22,11 +22,11 @@ Article is a parent class and it can be specified by the most important subclass
 
 * [SocialMediaPosting](https://schema.org/SocialMediaPosting "https://schema.org/SocialMediaPosting") class inherits the available properties from Article.
 
-* [BlogPosting](https://schema.org/BlogPosting "https://schema.org/BlogPosting") class inherits the available properties from Article.
+  * [BlogPosting](https://schema.org/BlogPosting "https://schema.org/BlogPosting") class inherits the available properties from Article.
 
-* [LiveBlogPosting](https://schema.org/LiveBlogPosting "https://schema.org/LiveBlogPosting") class inherits the available properties from Article.
+    * [LiveBlogPosting](https://schema.org/LiveBlogPosting "https://schema.org/LiveBlogPosting") class inherits the available properties from Article.
 
-* [DiscussionForumPosting](https://schema.org/DiscussionForumPosting "https://schema.org/DiscussionForumPosting") class inherits the available properties from Article.
+  * [DiscussionForumPosting](https://schema.org/DiscussionForumPosting "https://schema.org/DiscussionForumPosting") class inherits the available properties from Article.
 
 * [TechArticle](https://schema.org/TechArticle "https://schema.org/TechArticle") class inherits the available properties from Article.
 
