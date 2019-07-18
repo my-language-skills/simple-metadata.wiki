@@ -1,3 +1,7 @@
+That files will make possible: The creation of SM Descriptions
+* Vocabulary recommendations
+
+
 ## General
 
 **Catalog** Vocabulary Recommendations
