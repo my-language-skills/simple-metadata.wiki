@@ -42,7 +42,7 @@ Equivalences betwen each Key and the LRM, Schema, Lom and DC name.
 | A24-0  | Date Created           | --      | [dateCreated](https://schema.org/dateCreated)                                     | --               | --
 | A25-0  | Dated Published        | --      | [dateModified](https://schema.org/dateModified)                                   | --               | --
 | A26-0  | Date Modified          | --      | [datePublished](https://schema.org/datePublished)                                 | --               | --
-| A27-0  | Order                  | --      | position                                                                          | --               | -- xxxxxxxxxxxxx
+| A27-0  | Order                  | --      | position                                                                          | --               | -- xxxxxxx
 | A28-0  | Primary image of page  | --      | [primaryImageOfPage](https://schema.org/primaryImageOfPage) (2)                   | --               | --
 | A29-0  | Thumbnail              | --      | [thumbnailUrl](https://schema.org/thumbnailUrl)                                   | --               | --
 | A30-0  | Image                  | --      | [image](https://schema.org/image)                                                 | --               | --
