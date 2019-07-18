@@ -1,3 +1,6 @@
+That files will make possible: The creation of SM Descriptions
+* Fields Definitions
+
 
 ## General
 This category groups the general information that describes this learning object as a whole.
