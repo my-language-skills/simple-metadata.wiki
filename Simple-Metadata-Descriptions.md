@@ -24,7 +24,7 @@ Equivalences betwen each Key and the LRM, Schema, Lom and DC name.
 | A7-0   | About                  | --      | [about](https://schema.org/about)                                                 | --               | --
 | A8-0   | Description            | --      | description                                                                       | description      | DC.description
 | A9-0   | Category               | --      | articleSection (4)                                                                | --               | --
-| A10-0  | Tag                    | --      | [keywords](https://schema.org/keywords)                                           | keyword          | DC.subject (ARTICLESECTION SCHEMA)
+| A10-0  | Tag                    | --      | [keywords](https://schema.org/keywords)                                           | keyword          | DC.subject ( ARTICLESECTION SCHEMA )
 | A11-0  | Genre                  | --      | genre                                                                             | --               | --
 | A12.1  | Coverage: place        | --      | spatialCoverage                                                                   | coverage         | DC.coverage
 | A12.2  | Coverage: time         | --      | temporalCoverage                                                                  | coverage         | DC.coverage
