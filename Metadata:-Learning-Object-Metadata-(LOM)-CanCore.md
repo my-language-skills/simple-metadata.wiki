@@ -1,30 +1,30 @@
 
  Definitions: Metadata, Learning Objects, and the LOM
- Metadata, or data about data, acts similarly to a card or record in a library catalog, providing controlled and structured descriptions for books, recordings, and "resources" generally through searchable attributes such as title, author, date, location, description, and subject. And also like a library catalog record, a metadata record can be located separately from the resource it describes, or packaged with (or embedded within) that resource. 
- 
- This document interprets and refines a particular metadata standard developed specifically for the description of educational objects, or reusable digital educational resources. In this document, the term Learning Resource is used. This is done to avoid the controversy and confusion surrounding the term Learning Object (Friesen, 2003), and to reflect the fact that CanCore can be used to describe things other than those that conform to object-oriented design principles. 
- 
- As mentioned above, the metadata standard with which CanCore is primarily concerned is known as the Learning Object Metadata (LOM) standard, and is equivalent to the IMS Learning Resource Meta-data specification. The LOM standard comprises a multiplicity of parts: A datamodel, which defines the metadata elements and their general characteristics; and a number of bindings, which indicate how these elements are to be encoded in XML and other formats. 
+ Metadata, or data about data, acts similarly to a card or record in a library catalog, providing controlled and structured descriptions for books, recordings, and "resources" generally through searchable attributes such as title, author, date, location, description, and subject. And also like a library catalog record, a metadata record can be located separately from the resource it describes, or packaged with (or embedded within) that resource.
+
+ This document interprets and refines a particular metadata standard developed specifically for the description of educational objects, or reusable digital educational resources. In this document, the term Learning Resource is used. This is done to avoid the controversy and confusion surrounding the term Learning Object (Friesen, 2003), and to reflect the fact that CanCore can be used to describe things other than those that conform to object-oriented design principles.
+
+ As mentioned above, the metadata standard with which CanCore is primarily concerned is known as the Learning Object Metadata (LOM) standard, and is equivalent to the IMS Learning Resource Meta-data specification. The LOM standard comprises a multiplicity of parts: A datamodel, which defines the metadata elements and their general characteristics; and a number of bindings, which indicate how these elements are to be encoded in XML and other formats.
 
 
  CanCore’s Approach to Metadata
- CanCore’s understanding of metadata is based on conventional and emerging practices and techniques in library and information sciences. CanCore believes that much can be gained by combining the practices and solutions developed by librarians, catalogers, and indexers for long-standing information management problems. 
- 
+ CanCore’s understanding of metadata is based on conventional and emerging practices and techniques in library and information sciences. CanCore believes that much can be gained by combining the practices and solutions developed by librarians, catalogers, and indexers for long-standing information management problems.
+
  One metadata standard other than the LOM itself that has been especially significant for CanCore is the Dublin Core Metadata Element Set (DCMES). This element set "was created to provide a core set of elements that could be shared across disciplines or within any type of organization needing to organize and classify information" (Dublin Core Metadata Initiative, 2002b). The CanCore guidelines make significant reference to normative statements, recommendations, and documents issued by the DCMI and members of the Dublin Core (DC) community in general.
- 
+
  CanCore’s element subset has been defined in keeping with the DCMI's minimalist approach. According to this approach, minimizing the variety and complexity of metadata elements is seen as ultimately benefiting metadata creation and implementation, and as assisting in resource discovery. CanCore sees this as applying to learning object metadata as well, and understands a law of diminishing returns as governing metadata use and creation. Like any other data management processes (such as data normalization or the control of information quality), the creation of metadata requires an investment of resources. However, the relationship between investment in metadata creation and the resulting level of resource discoverability is not linear. The more elements from a metadata set that are implemented, the greater the investment of resources that is required. In addition, the more data elements used, the greater the chances for error and divergence among record creators and implementations. CanCore’s work proceeds from the assumption that a few well-chosen and well-implemented metadata elements will enhance resource discovery in a cost-effective manner. Consequently, CanCore has defined a subset of 46 "active" LOM elements.
 
  Vocabulary: (http://aspect.vocman.com/vbe/browse)
 
 
-	
-	
+
+
 /**
  * -------------------------------------------------------------------------------------------------------------------
  * 1:General
- * 
+ *
  * This category groups the general information that describes this learning object as  whole.
- * 
+ *
  * Size: 1
  * Order: Unspecified
  *
@@ -45,9 +45,9 @@
  * 1.6  :Coverage (no)
  * 1.7  :Structure (no)
  * 1.8  :Aggregation Level
- *	
+ *
  */
-	
+
 
 /**
  *
@@ -58,7 +58,7 @@
  *
  * Examples: ```<catalog>URI</catalog>```
  *
- * 1.1.2:Entry 
+ * 1.1.2:Entry
  * 		(The value of the identifier within the identification or cataloging scheme that designates or identifies this learning object. A namespace-specific string.)
  *		CharacterString(smallest permitted maximum: 1000 char)
  * Examples: <identifier>
@@ -77,7 +77,7 @@
  * Examples: <title>
  * 				<string language="eng">Circuit Switching in Action</string>
  * 			</title>
- * 
+ *
 */
 
 /**
@@ -132,13 +132,13 @@
 */
 
 
-	
+
 /**
  * -------------------------------------------------------------------------------------------------------------------
  * 2:Life Cycle
- * 
+ *
  * This category describes the history and current state of this learning object and those entities that have affected this learning object during its evolution.
- * 
+ *
  * Size: 1
  * Order: Unspecified
  *
@@ -155,7 +155,7 @@
  * 2.3.1:Role
  * 2.3.2:Entity
  * 2.3.3:Date
- * 
+ *
 */
 
 /**
@@ -188,14 +188,14 @@
  * 2.3.1:Role
  *		 Kind of contribution.Note: Minimally, the Author(s) of the learning object should be described
  *		 Vocabulary(State)
- *	
+ *
  * Examples: <role>
  *				<source>LOMv1.0</source>
  *				<value>author</value>
  *			 </role>
  *
  * 2.3.2:Entity
- *		 The identification of and information about entities contributing to this learning object. 
+ *		 The identification of and information about entities contributing to this learning object.
  *		 The entities shall beordered as most relevant first.
  *		 CharacterString(smallest permitted maximum:1000 char)
  *
@@ -224,13 +224,13 @@
 /**
  * -------------------------------------------------------------------------------------------------------------------
  * 3: Meta-Metadata
- * 
+ *
  * This category describes this metadata record itself (rather than the learning object that this record describes).
  * This category describes how the metadata instance can be identified; who created this metadata instance; and how, when, and with what references.
  * NOTE: This is not the information that describes the learning object itself.
- * 
- * Size:1 
- * Order:Unspecified 
+ *
+ * Size:1
+ * Order:Unspecified
  *
  * -------------------------------------------------------------------------------------------------------------------
  *
@@ -248,7 +248,7 @@
  * 3.2.3:Date
  * 3.3  :Metadata Schema
  * 3.4  :Language
- * 
+ *
 */
 
 /**
@@ -259,7 +259,7 @@
  *		 Character-String(smallest permitted maximum:1000 char)
  *
  * Examples: <catalog>TeleCampus</catalog>
- *				
+ *
  * 3.1.2:Entry
  *		 The value of the identifier within the identification or cataloging scheme that designates
  *		 or identifies this metadata record. A namespacespecific string.
@@ -274,7 +274,7 @@
 * 3.2  :Contribute (Smallest permitted maximum:10 items)
 * 3.2.1:Role
 *		Kind of contribution.Exactly one instance of this data element with the value Creator should exist.
-*		Vocabulary(State)		
+*		Vocabulary(State)
 *
 * 3.2.2:Entity
 *		The identification of and information about entities (i.e., people,organizations) contributing to this metadata instance.
@@ -319,9 +319,9 @@
 /**
  * -------------------------------------------------------------------------------------------------------------------
  * 4:Technical
- * 
+ *
  * This category describes the technical requirements and characteristics of this learning object.
- * 
+ *
  * Size: 1
  * Order: Unspecified
  *
@@ -345,7 +345,7 @@
  * 4.5    :Installation Remarks (Not Important)
  * 4.6    :Other Platform Requirements
  * 4.7    :Duration
- * 
+ *
 */
 
 /**
@@ -359,7 +359,7 @@
 
 /**
  * 4.2   :Size (1 item)
- *		  The size of the digital learning object in bytes (octets). 
+ *		  The size of the digital learning object in bytes (octets).
  *		  The size is represented as a decimal value (radix10).
  *		  Character-String(smallest permitted maximum:30 char)
  *
@@ -379,9 +379,9 @@
 /**
  * 4.4   :Explanation (Smallest permitted maximum:40 items)
  * 4.4.1 :OrComposite (Smallest permitted maximum:40 items)
- *		  Grouping of multiple requirements. 
+ *		  Grouping of multiple requirements.
  *		  The composite requirement is satisfied when one of the composite requirements is satisfied
- * 
+ *
  * 4.4.1.1:Type
  *		   The technology required to use this learning object, e.g., hardware, software,network.
  *		   Vocabulary(State)
@@ -451,12 +451,12 @@
 /**
  * -------------------------------------------------------------------------------------------------------------------
  * 5:Educational
- * 
+ *
  * This category describes the key educational or pedagogic characteristics of this learning object.
  * NOTE: This is the pedagogic information essential to those involved in achieving a quality learning experience. The audience for this metadata includes teachers, managers, authors, and learners.
- * 
+ *
  * Size: Smallest permitted maximum: 100 items
- * Order:Unspecified 
+ * Order:Unspecified
  *
  * -------------------------------------------------------------------------------------------------------------------
  *
@@ -505,7 +505,7 @@
 
 /**
 * 5.3   :Interactivity Level (1 item)
-*		 The degree of interactivity characterizing this learning object. Interactivity in this context refers to the degree to 
+*		 The degree of interactivity characterizing this learning object. Interactivity in this context refers to the degree to
 *		 which the learner can influence the aspect or behaviour oft he learning object.
 *		 Vocabulary(Enumerated)
 *
@@ -578,7 +578,7 @@
 
 /**
  * 5.9   :Typical Learning Time (1 item)
- *		  Approximate or typical time it takes to work with 
+ *		  Approximate or typical time it takes to work with
  *		  or through this learning object for the typical intended target audience.
  *		  Duration
  *
@@ -616,10 +616,10 @@
 /**
  * -------------------------------------------------------------------------------------------------------------------
  * 6:Rights
- * 
+ *
  * This category describes the intellectual property rights and conditions of use for this learning object.
  * NOTE: The intent is to reuse results of ongoing work in the Intellectual Property Rights and ecommerce communities. This category currently provides the absolute minimum level of detail only.
- * 
+ *
  * Size: 1
  * Order: Unspecified
  *
@@ -633,7 +633,7 @@
  * 6.1:Cost
  * 6.2:Copyright and Other Restrictions
  * 6.3:Description
- * 
+ *
 */
 
 /**
@@ -676,10 +676,10 @@
 /**
  * -------------------------------------------------------------------------------------------------------------------
  * 7:Relation
- * 
+ *
  * This category defines the relationship between this learning object and other learning objects, if any.
  * To define multiple relationships, there may be multiple instances of this category. If there is more than one target learning object, then each target shall have a new relationship instance.
- * 
+ *
  * Size: Smallest permitted maximum:100 items
  * Order: Unordered
  *
@@ -697,10 +697,10 @@
  * 7.2.1.2:Entry
  * 7.2.2  :Description (Not Important)
  *
-*/	
+*/
 /**
  * 7.1    :Kind (1 item)
- *		   Nature of the relationship between this learning object and 
+ *		   Nature of the relationship between this learning object and
  *		   the target learning object, identified by 7.2:Relation.Resource.
  *		   Vocabulary(State)
  *
@@ -721,7 +721,7 @@
  * Examples: <catalog>DOI</catalog>
  *
  * 7.2.1.2:Entry
- *		   The value of the identifier within the identification or cataloging scheme that designates 
+ *		   The value of the identifier within the identification or cataloging scheme that designates
  *		   or identifies the target learning object. A namespace-specific string
  *		   CharacterString (smallest permitted maximum:1000 char)
  *
@@ -736,16 +736,16 @@
  *				<string language="eng">An Introduction to Perl: The
  *				textbook this online tutorial is based on.</string>
  *			</description>
-*/	
-		
+*/
+
 
 /**
  * -------------------------------------------------------------------------------------------------------------------
  * 8:Annotation
- * 
+ *
  * This category provides comments on the educational use of this learning object, and information on when and by whom the comments were created.
  * This category enables educators to share their assessments of learning objects, suggestions for use, etc.
- * 
+ *
  * Size: Smallest permitted maximum: 30 items
  * Order: Unordered
  * -------------------------------------------------------------------------------------------------------------------
@@ -758,7 +758,7 @@
  * 8.1:Entity
  * 8.2:Date
  * 8.3:Description
- * 
+ *
 */
 
 /**
@@ -801,19 +801,19 @@
 /**
  * -------------------------------------------------------------------------------------------------------------------
  * 9:Classification
- * 
+ *
  * This category describes where this learning object falls within a particular classification system. To define multiple classifications there may be multiple instances of this category.
- * 
+ *
  * Size: Smallest permitted maximum: 40 items
  * Order: Unordered
  *
  * -------------------------------------------------------------------------------------------------------------------
  *
-*/	
+*/
 
 /**
  *
- *The sub-elements in this category are:
+ * The sub-elements in this category are:
  * 9.1    :Purpose
  * 9.2    :Taxon Path
  * 9.2.1  :Source
@@ -839,7 +839,7 @@
 
 /**
  * 9.2    :Taxon Path (Smallest permitted maximum:15 items)
- * 9.2.1  :Source		   
+ * 9.2.1  :Source
  *		   The name of the classification system.
  *		   LangString (smallest permitted maximum:1000 char)
  *
@@ -887,4 +887,3 @@
  *			</keyword>
  *
 */
-	

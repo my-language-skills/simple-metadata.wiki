@@ -2,54 +2,54 @@
 
 Equivalences betwen each Key and the LRM, Schema, Lom and DC name.
 
-| Cod    | Key                    | LRMI    | Schema                                                                            | LOM              | DC
-| ------ | ---------------------- | ------- | --------------------------------------------------------------------------------- | ---------------- | -------------------------
-| A1-1   | Identifier: URI        | NA      | NA                                                                                | identifier       | NA
-| A1.1-1 |  └Catalog              | --      | --                                                                                | catalog          | --
-| A1.2-1 |  └Entry                | --      | --                                                                                | entry            | DC.identifier
-| A1-2   | Identifier: ISSN       | NA      | issn (1)                                                                          | identifier       | NA
-| A1.1-2 |  └Catalog              | --      | --                                                                                | catalog          | --
-| A1.2-2 |  └Entry                | --      | --                                                                                | entry            | DC.identifier
-| A1-3   | Identifier: ISBN       | NA      | isbn (3)                                                                          | identifier       | NA
-| A1.1-3 |  └Catalog              | --      | --                                                                                | catalog          | --
-| A1.2-3 |  └Entry                | --      | --                                                                                | entry            | DC.identifier
-| A1-4   | Identifier: eBook ISBN | NA      | isbn (3)                                                                          | identifier       | NA
-| A1.1-4 |  └Catalog              | --      | --                                                                                | catalog          | --
-| A1.2-4 |  └Entry                | --      | --                                                                                | entry            | DC.identifier
-| A2-0   | Title                  | --      | [name](https://schema.org/name)                                                   | title            | DC.title
-| A3-0   | Alternative title      | --      | alternateName                                                                     | --               | --
-| A4-0   | Headline               | --      | [headline](https://schema.org/headline)                                           | --               | --
-| A5-0   | Alternative Headline   | --      | alternativeHeadline                                                               | --               | --
-| A6-0   | Language               | --      | [inLanguage](https://schema.org/inLanguage)                                       | language         | DC.language
-| A7-0   | About                  | --      | [about](https://schema.org/about)                                                 | --               | --
-| A8-0   | Description            | --      | description                                                                       | description      | DC.description
-| A9-0   | Category               | --      | articleSection (4)                                                                | --               | --
-| A10-0  | Tag                    | --      | [keywords](https://schema.org/keywords)                                           | keyword          | DC.subject ( ARTICLESECTION SCHEMA )
-| A11-0  | Genre                  | --      | genre                                                                             | --               | --
-| A12.1  | Coverage: place        | --      | spatialCoverage                                                                   | coverage         | DC.coverage
-| A12.2  | Coverage: time         | --      | temporalCoverage                                                                  | coverage         | DC.coverage
-| A13-0  | Structure              | --      | --                                                                                | structure        | --
-| A14-0  | Aggregation Level      | --      | --                                                                                | aggregationLevel | --
-| A15-0  | Family Friendly        | --      | isFamilyFriendly                                                                  | --               | --
-| A16-0  | Publishing Principles  | --      | publishingPrinciples                                                              | --               | --
-| A17-0  | Publisher              | --      | [publisher](https://schema.org/publisher) ([logo](https://schema.org/logo) [name]()) | --            | --
-| A18-0  | Author Organization    | --      | sourceOrganization                                                                | --               | --
-| A19-0  | Last reviewed          | --      | [lastReviewed](https://schema.org/lastReviewed) (2)                               | --               | --
-| A20-0  | Reviewed by            | --      | [reviewebBy](https://schema.org/reviewebBy) (2)                                   | --               | --
-| A21-0  | Author                 | --      | [author](https://schema.org/author)                                               | --               | --
-| A22-0  | Author last editor     | --      | [author](https://schema.org/author)                                               | --               | --
-| A23-0  | Editor                 | --      | [editor](https://schema.org/editor)                                               | --               | --
-| A24-0  | Date Created           | --      | [dateCreated](https://schema.org/dateCreated)                                     | --               | --
-| A25-0  | Dated Published        | --      | [dateModified](https://schema.org/dateModified)                                   | --               | --
-| A26-0  | Date Modified          | --      | [datePublished](https://schema.org/datePublished)                                 | --               | --
-| A27-0  | Order                  | --      | position                                                                          | --               | -- xxxxxxx
-| A28-0  | Primary image of page  | --      | [primaryImageOfPage](https://schema.org/primaryImageOfPage) (2)                   | --               | --
-| A29-0  | Thumbnail              | --      | [thumbnailUrl](https://schema.org/thumbnailUrl)                                   | --               | --
-| A30-0  | Image                  | --      | [image](https://schema.org/image)                                                 | --               | --
-| A31-0  | Content                | --      | [Text](https://schema.org/Text)/[articleBody](https://schema.org/articleBody) (4) | --               | --
-| A32-0  | Section                | --      | [articleSection](https://schema.org/articleSection) (4)                           | --               | --
-| A33-0  | Word Count             | --      | [wordCount](https://schema.org/wordCount) (4)                                     | --               | --
-| A34-0  | URL                    | --      | [URL](https://schema.org/url)                                                     | --               | --
+| Cod    | Key                    | Schema                                                                            | Values                          | --
+| ------ | ---------------------- | --------------------------------------------------------------------------------- | ------------------------------- | --
+| A1-1   | Identifier: URI        | NA                                                                                | --                              |  Provide a name for the identification scheme and a unique value to identify the resource.       
+| A1.1-1 |  └Catalog              | --                                                                                | `URI`                           | --
+| A1.2-1 |  └Entry                | --                                                                                | --                              | --
+| A1-2   | Identifier: ISSN       | issn (1)                                                                          | --                              | --
+| A1.1-2 |  └Catalog              | --                                                                                | `ISSN`                          | --
+| A1.2-2 |  └Entry                | --                                                                                | --                              | --
+| A1-3   | Identifier: ISBN       | isbn (3)                                                                          | --                              | --
+| A1.1-3 |  └Catalog              | --                                                                                | `ISBN`                          | --
+| A1.2-3 |  └Entry                | --                                                                                | --                              | --
+| A1-4   | Identifier: eBook ISBN | isbn (3)                                                                          | --                              | --
+| A1.1-4 |  └Catalog              | --                                                                                | `ISBN`                          | --
+| A1.2-4 |  └Entry                | --                                                                                | --                              | --
+| A2-0   | Title                  | [name](https://schema.org/name)                                                   | [Text](https://schema.org/Text) | --
+| A3-0   | Alternative title      | alternateName                                                                     | --                              | --
+| A4-0   | Headline               | [headline](https://schema.org/headline)                                           | [Text](https://schema.org/Text) | --
+| A5-0   | Alternative Headline   | alternativeHeadline                                                               | --                              | --
+| A6-0   | Language               | [inLanguage](https://schema.org/inLanguage)                                       | ISO 639 Text](https://schema.org/Text) | --
+| A7-0   | About                  | [about](https://schema.org/about)                                                 | [Text](https://schema.org/Text) | --
+| A8-0   | Description            | description                                                                       | --                              | DC.description
+| A9-0   | Category               | articleSection (4)                                                                | --                              | --
+| A10-0  | Tag                    | [keywords](https://schema.org/keywords)                                           | [Text](https://schema.org/Text) |
+| A11-0  | Genre                  | genre                                                                             | --                              | --
+| A12.1  | Coverage: place        | spatialCoverage                                                                   | --                              | --
+| A12.2  | Coverage: time         | temporalCoverage                                                                  | --                              | --
+| A13-0  | Structure              | --                                                                                | atomic, collection, networked, hierarchical, linear | --
+| A14-0  | Aggregation Level      | --                                                                                | 1, 2, 3, 4                      | --
+| A15-0  | Family Friendly        | isFamilyFriendly                                                                  | Yes or Not                      | --
+| A16-0  | Publishing Principles  | publishingPrinciples                                                              | --               | --
+| A17-0  | Publisher              | [publisher](https://schema.org/publisher) ([logo](https://schema.org/logo) [name]()) | [URL](https://schema.org/URL) - [Text](https://schema.org/Text) or [Organization](https://schema.org/Organization)* | --
+| A18-0  | Author Organization    | sourceOrganization                                                                | --               | --
+| A19-0  | Last reviewed          | [lastReviewed](https://schema.org/lastReviewed) (2)                               | [Date](https://schema.org/Date) | --
+| A20-0  | Reviewed by            | [reviewebBy](https://schema.org/reviewebBy) (2)                                   | --               | --
+| A21-0  | Author                 | [author](https://schema.org/author)                                               | --               | --
+| A22-0  | Author last editor     | [author](https://schema.org/author)                                               | --               | --
+| A23-0  | Editor                 | [editor](https://schema.org/editor)                                               | --               | --
+| A24-0  | Date Created           | [dateCreated](https://schema.org/dateCreated)                                     | --               | --
+| A25-0  | Dated Published        | [dateModified](https://schema.org/dateModified)                                   | --               | --
+| A26-0  | Date Modified          | [datePublished](https://schema.org/datePublished)                                 | --               | --
+| A27-0  | Order                  | position                                                                          | --               | -- xxxxxxx
+| A28-0  | Primary image of page  | [primaryImageOfPage](https://schema.org/primaryImageOfPage) (2)                   | --               | --
+| A29-0  | Thumbnail              | [thumbnailUrl](https://schema.org/thumbnailUrl)                                   | --               | --
+| A30-0  | Image                  | [image](https://schema.org/image)                                                 | --               | --
+| A31-0  | Content                | [Text](https://schema.org/Text)/[articleBody](https://schema.org/articleBody) (4) | --               | --
+| A32-0  | Section                | [articleSection](https://schema.org/articleSection) (4)                           | --               | --
+| A33-0  | Word Count             | [wordCount](https://schema.org/wordCount) (4)                                     | --               | --
+| A34-0  | URL                    | [URL](https://schema.org/url)                                                     | --               | --
 
 1 WebSite; Blog
 2 WebPage
@@ -63,37 +63,37 @@ This category groups the general information that describes this resource as a w
 | Cod    | Key                    | Definitions                                                                                                            | Values
 | --     | ---------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------
 | A1-1   | Identifier: URI        | Provide a name for the identification scheme and a unique value to identify the resource.                              | --
-| A1.1-1 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. | `URI`
+| A1.1-1 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource.
 | A1.2-1 |  └Entry                | Provide the actual value of the URN or identifier as derived from any specified identification scheme.                 | --
 | A1-2   | Identifier: ISSN       | Provide a name for the identification scheme and a unique value to identify the resource.                              | --
-| A1.1-2 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. | `ISSN`
+| A1.1-2 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource.
 | A1.2-2 |  └Entry                | Provide the actual value of the ISSN.                                                                                  | --
 | A1-3   | Identifier: ISBN       | Provide a name for the identification scheme and a unique value to identify the resource.                              | --
-| A1.1-3 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. | `ISBN`
+| A1.1-3 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. |
 | A1.2-3 |  └Entry                | Provide the actual value of the ISBN.                                                                                  | --
 | A1-4 | Identifier: eBook ISBN   | Provide a name for the identification scheme and a unique value to identify the resource.                              | --
-| A1.1-4 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. | `ISBN`
+| A1.1-4 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. |
 | A1.2-4 |  └Entry                | Provide the actual value of the URN or identifier as derived from any specified identification scheme.                 | --
-| A2-0   | Title                  | Name given to this resource.                                                                                           | -- | [Text](https://schema.org/Text)
+| A2-0   | Title                  | Name given to this resource.                                                                                           | -- |
 | A3-0   | Alternative title      | A secondary title of the resource.                                                                                     | --
-| A4-0   | Headline               | --                                                                                                                     | -- | [Text](https://schema.org/Text)
+| A4-0   | Headline               | --                                                                                                                     | --
 | A5-0   | Alternative Headline   | --                                                                                                                     | --
-| A6-0   | Language               | Language or languages used within the resource to communicate to the intended user.                                    | ISO 639 | Text](https://schema.org/Text)
-| A7-0   | About                  | --                                                                                                                     | -- | [Text](https://schema.org/Text)
+| A6-0   | Language               | Language or languages used within the resource to communicate to the intended user.                                    |
+| A7-0   | About                  | --                                                                                                                     | --
 | A8-0   | Description            | Provide a neutral and concise yet thorough description of the resource.                                                | --
 | A9-0   | Category               | --                                                                                                                     | --
-| A10-0  | Tag                    | Use the most specific terms that are descriptive of the subject covered by the resource.                               | -- | [Text](https://schema.org/Text)
+| A10-0  | Tag                    | Use the most specific terms that are descriptive of the subject covered by the resource.                               | -- |
 | A11-0  | Genre                  | --                                                                                                                     | --
 | A12.1  | Coverage: place        | Indicate the areas, regions, and/or jurisdictions covered by the content of the resource.                              | --
 | A12.2  | Coverage: time         | Indicate the time period covered by the content of the resource.                                                       | --
-| A13-0  | Structure              | Indicate the way in which the resource is logically related to other resources to form an aggregate or composite resource. | atomic, collection, networked, hierarchical, linear
-| A14-0  | Aggregation Level      | Indicate the number of times that the resource or its component parts can be decomposed into still smaller components. | 1, 2, 3, 4
-| A15-0  | Family Friendly        | Indicates if the content is family friendly                                                                            | Yes or Not
+| A13-0  | Structure              | Indicate the way in which the resource is logically related to other resources to form an aggregate or composite resource. |
+| A14-0  | Aggregation Level      | Indicate the number of times that the resource or its component parts can be decomposed into still smaller components. |
+| A15-0  | Family Friendly        | Indicates if the content is family friendly                                                                            |
 | A16-0  | Publishing Principles  | Provie a document describing the editorial principles that relate to the activities as a publisher.                    | --
-| A17-0  | Publisher              | --                                                                                                                     | -- | [URL](https://schema.org/URL) - [Text](https://schema.org/Text) or [Organization](https://schema.org/Organization)*
+| A17-0  | Publisher              | --                                                                                                                     | -- |
 | A18-0  | Author Organization    | --                                                                                                                     | --
-| A19-0  | Last reviewed          | --                                                                                                                     | -- | [Date](https://schema.org/Date)
-| A20-0  | Reviewed by            | --                                                                                                                     | -- | [Person](https://schema.org/Person)
+| A19-0  | Last reviewed          | --                                                                                                                     | -- |
+| A20-0  | Reviewed by            | --                                                                                                                     | -- |
 | A21-0  | Author                 | --                                                                                                                     | -- | [Person](https://schema.org/Person)
 | A22-0  | Author last editor     | --                                                                                                                     | -- | [Person](https://schema.org/Person)
 | A23-0  | Editor                 | --                                                                                                                     | -- | [Person](https://schema.org/Person)

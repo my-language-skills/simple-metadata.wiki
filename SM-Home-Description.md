@@ -2,7 +2,7 @@ By default, WebSite class is activated after Simple Metadata activation. If WebS
 
 ## Classes properties
 
-In Home Page, we can use Blog or WebSite class (book in a PB installation). 
+In Home Page, we can use Blog or WebSite class (book in a PB installation).
 
 * **Blog**: No properties from [Blog](https://schema.org/Blog "https://schema.org/Blog") class are used.
 

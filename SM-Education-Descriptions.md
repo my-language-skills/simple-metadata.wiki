@@ -10,20 +10,90 @@ tal vez https://schema.org/alignmentType vale para difficulty.
 Equivalences betwen each Key and the LRM, Schema, Lom and DC name.
 
 
-| Cod   | Key                    | LRMI                 | Schema.org     | LOM                  | DC
-| ----- | ---------------------- | -------------------- | -------------- | -------------------- | --
+| Cod   | Key                    | LRMI                 | Schema.org                                                      | LOM                  | DC
+| ----- | ---------------------- | -------------------- | --------------------------------------------------------------- | -------------------- | --
 | E1-0  | Interactivity Type     | interactivityType    | [interactivityType](https://schema.org/interactivityType)       | interactivityType    | --
 | E2-0  | Learning Resource Type | learningResourceType | [learningResourceType](https://schema.org/learningResourceType) | learningResourceType | DC.type
-| E3-0  | Interactivity Level    | --                   | --             | interactivityLevel   | --
-| E4-0  | Semantic Density       | --                   | --             | semanticDensity      | --
+| E3-0  | Interactivity Level    | --                   | --                                                              | interactivityLevel   | --
+| E4-0  | Semantic Density       | --                   | --                                                              | semanticDensity      | --
 | E5-0  | Intended End User Role | EducationalAudience  | [educationalRole](https://schema.org/educationalRole)           | intendedEndUserRole  | --
 | E6-0  | Context                | educationalUse       | [educationalUse](https://schema.org/educationalUse)             | context              | --
 | E7-0  | Typical Age Range      | typicalAgeRange      | [typicalAgeRange](https://schema.org/typicalAgeRange)           | typicalAgeRange      | --
-| E8-0  | Difficulty             | --                   | --             | difficulty           | --
+| E8-0  | Difficulty             | --                   | --                                                              | difficulty                            | --
 | E9-0  | Typical Learning Time  | timeRequired         | [timeRequired](https://schema.org/timeRequired)                 | typicalLearningTime  | --
-| E10-0 | Description            | --                   | -- description | description          | --
-| E11-0 | Language               | --                   | --             | language             | --
-| E12-0 | Cognitive Process      | --                   | --             | cognitiveProcess (ES)| --
+| E10-0 | Description            | --                   | -- description                                                  | description          | --
+| E11-0 | Language               | --                   | --                                                              | language             | --
+| E12-0 | Cognitive Process      | --                   | --                                                              | cognitiveProcess (ES)| --
+
+## classification
+| Cod      | Field                          | LOM         | LRMI                   | Schema.org      | DC
+| -------- | ------------------------------ | ----------- | ---------------------- | --------------- | --
+| I1-1     | Purpose: discipline            | purpose     | --                     | --              | --
+| I2-1     | Taxon Path                     | taxonpath   | educationalAlignment   | AlignmentObject | NA
+| I2.1-1   |  └Source                       | source      | --                     | --              | --
+| I2.2-1   |  └Taxon                        | taxon       | NA                     | NA              | NA
+| I2.2.1-1 |    └Id                         | id          | --                     | --              | --
+| I2.2.2-1 |    └Entry                      | entry       | --                     | --              | --
+| I3-1     | Description                    | description | --                     | --              | --
+| I4-1     | Keyword                        | keyword     | --                     | --              | --
+| I1-2     | Purpose: prerequisite          | purpose     | --                     | --              | --
+| I2-2     | Taxon Path                     | taxonpath   | educationalAlignment   | AlignmentObject | NA
+| I2.1-2   |  └Source                       | source      | --                     | --              | --
+| I2.2-2   |  └Taxon                        | taxon       | NA                     | NA              | NA
+| I2.2.1-2 |    └Id                         | id          | --                     | --              | --
+| I2.2.2-2 |    └Entry                      | entry       | --                     | --              | --
+| I3-2     | Description                    | description | --                     | --              | --
+| I4-2     | Keyword                        | keyword     | --                     | --              | --
+| I1-3     | Purpose: educational objective | purpose     | --                     | --              | --
+| I2-3     | Taxon Path                     | taxonpath   | educationalAlignment   | AlignmentObject | NA
+| I2.1-3   |  └Source                       | source      | --                     | --              | --
+| I2.2-3   |  └Taxon                        | taxon       | NA                     | NA              | NA
+| I2.2.1-3 |    └Id                         | id          | --                     | --              | --
+| I2.2.2-3 |    └Entry                      | entry       | --                     | --              | --
+| I3-3     | Description                    | description | --                     | --              | --
+| I4-3     | Keyword                        | keyword     | --                     | --              | --
+| I1-4     | Purpose: accessibility restrictions | purpose     | --                     | --              | --
+| I2-4     | Taxon Path                     | taxonpath   | educationalAlignment   | AlignmentObject | NA
+| I2.1-4   |  └Source                       | source      | --                     | --              | --
+| I2.2-4   |  └Taxon                        | taxon       | NA                     | NA              | NA
+| I2.2.1-4 |    └Id                         | id          | --                     | --              | --
+| I2.2.2-4 |    └Entry                      | entry       | --                     | --              | --
+| I3-4     | Description                    | description | --                     | --              | --
+| I4-4     | Keyword                        | keyword     | --                     | --              | --
+| I1-5     | Purpose: educational level     | purpose     | --                     | --              | --
+| I2-5     | Taxon Path                     | taxonpath   | educationalAlignment   | AlignmentObject | NA
+| I2.1-5   |  └Source                       | source      | --                     | --              | --
+| I2.2-5   |  └Taxon                        | taxon       | NA                     | NA              | NA
+| I2.2.1-5 |    └Id                         | id          | --                     | --              | --
+| I2.2.2-5 |    └Entry                      | entry       | --                     | --              | --
+| I3-5     | Description                    | description | --                     | --              | --
+| I4-5     | Keyword                        | keyword     | --                     | --              | --
+| I1-6     | Purpose: skill level           | purpose     | --                     | --              | --
+| I2-6     | Taxon Path                     | taxonpath   | educationalAlignment   | AlignmentObject | NA
+| I2.1-6   |  └Source                       | source      | --                     | --              | --
+| I2.2-6   |  └Taxon                        | taxon       | NA                     | NA              | NA
+| I2.2.1-6 |    └Id                         | id          | --                     | --              | --
+| I2.2.2-6 |    └Entry                      | entry       | --                     | --              | --
+| I3-6     | Description                    | description | --                     | --              | --
+| I4-6     | Keyword                        | keyword     | --                     | --              | --
+| I1-7     | Purpose: security level        | purpose     | --                     | --              | --
+| I2-7     | Taxon Path                     | taxonpath   | educationalAlignment   | AlignmentObject | NA
+| I2.1-7   |  └Source                       | source      | --                     | --              | --
+| I2.2-7   |  └Taxon                        | taxon       | NA                     | NA              | NA
+| I2.2.1-7 |    └Id                         | id          | --                     | --              | --
+| I2.2.2-7 |    └Entry                      | entry       | --                     | --              | --
+| I3-7     | Description                    | description | --                     | --              | --
+| I4-7     | Keyword                        | keyword     | --                     | --              | --
+| I1-8     | Purpose: competency            | purpose     | --                     | --              | --
+| I2-8     | Taxon Path                     | taxonpath   | educationalAlignment   | AlignmentObject | NA
+| I2.1-8   |  └Source                       | source      | --                     | --              | --
+| I2.2-8   |  └Taxon                        | taxon       | NA                     | NA              | NA
+| I2.2.1-8 |    └Id                         | id          | --                     | --              | --
+| I2.2.2-8 |    └Entry                      | entry       | --                     | --              | --
+| I3-8     | Description                    | description | --                     | --              | --
+| I4-8     | Keyword                        | keyword     | --                     | --              | --
+
+ 'assesses', 'teaches', 'requires', 'textComplexity', 'readingLevel', 'educationalSubject', and 'educationalLevel'.
 
 # Fields Definitions
 
@@ -43,6 +113,92 @@ This category groups the general information that describes this resource as a w
 | ------- | Description            | Comments on how this learning object is to be used.                                                                                      | --
 | ------- | Language               | The human language used by the typical intended user of this learning object.                                                            | ISO 639
 | ------- | Cognitive Process      | --                                                                                                                                       | (Spanish version have options)
+
+
+
+CLASSIFICATION
+## Classification
+This category describes where this learning object falls within a particular classification system.
+
+| Source  | Field                   | Definitions                                                                                        | --
+| ------- | ----------------------- | -------------------------------------------------------------------------------------------------- | --
+| ------- | Purpose: discipline     | The purpose of classifying this learning object.                                                   | `iscedField-discipline`
+| ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term.  | --
+| ------- |  └Source    | The name of the classification system.                                                             | educationalFramework - ISCED-2013
+| ------- |  └Taxon     | Taxon and its sub-elements to indicate a taxon term or the hierarchical series of taxon terms that can be used to describe the learning resource. | --
+| ------- |    └Id      | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy. | --
+| ------- |    └Entry   | The textual label of the taxon.                                                                    | --
+| ------- | Description | Description of the learning object relative to the stated 9.1:Classification.                      | --
+| ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
+
+
+
+
+
+| ------- | Purpose     | The purpose of classifying this learning object.                                                   | `iscedField-educational objective`
+| ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term.  | --
+| ------- |  └Source    | The name of the classification system.                                                             | educationalFramework
+| ------- |  └Taxon     | Taxon and its sub-elements to indicate a taxon term or the hierarchical series of taxon terms that can be used to describe the learning resource. | --
+| ------- |    └Id      | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy. | --
+| ------- |    └Entry   | The textual label of the taxon.                                                                    | --
+| ------- | Description | Description of the learning object relative to the stated 9.1:Classification.                      | --
+| ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
+
+
+
+
+
+| ------- | Purpose     | The purpose of classifying this learning object.                                                   | `educational level`
+| ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term.  | --
+| ------- |  └Source    | The name of the classification system.                                                             | --
+| ------- |  └Taxon     | Taxon and its sub-elements to indicate a taxon term or the hierarchical series of taxon terms that can be used to describe the learning resource. | --
+| ------- |    └Id      | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy. | --
+| ------- |    └Entry   | The textual label of the taxon.                                                                    | --
+| ------- | Description | Description of the learning object relative to the stated 9.1:Classification.                      | --
+| ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
+
+
+
+
+
+
+
+
+| ------- | Purpose     | The purpose of classifying this learning object.                                                   | `prerequisite`
+| ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term.  | --
+| ------- |  └Source    | The name of the classification system.                                                             | --
+| ------- |  └Taxon     | Taxon and its sub-elements to indicate a taxon term or the hierarchical series of taxon terms that can be used to describe the learning resource. | --
+| ------- |    └Id      | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy. | --
+| ------- |    └Entry   | The textual label of the taxon.                                                                    | --
+| ------- | Description | Description of the learning object relative to the stated 9.1:Classification.                      | --
+| ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
+
+| ------- | Purpose     | The purpose of classifying this learning object.                                                   | `accessibility restrictions`
+| ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term.  | --
+| ------- |  └Source    | The name of the classification system.                                                             | --
+| ------- |  └Taxon     | Taxon and its sub-elements to indicate a taxon term or the hierarchical series of taxon terms that can be used to describe the learning resource. | --
+| ------- |    └Id      | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy. | --
+| ------- |    └Entry   | The textual label of the taxon.                                                                    | --
+| ------- | Description | Description of the learning object relative to the stated 9.1:Classification.                      | --
+| ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
+
+| ------- | Purpose     | The purpose of classifying this learning object.                                                   | `skill level`
+| ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term.  | --
+| ------- |  └Source    | The name of the classification system.                                                             | --
+| ------- |  └Taxon     | Taxon and its sub-elements to indicate a taxon term or the hierarchical series of taxon terms that can be used to describe the learning resource. | --
+| ------- |    └Id      | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy. | --
+| ------- |    └Entry   | The textual label of the taxon.                                                                    | --
+| ------- | Description | Description of the learning object relative to the stated 9.1:Classification.                      | --
+| ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
+| ------- | Purpose     | The purpose of classifying this learning object.                                                   | `competency`
+| ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term.  | --
+| ------- |  └Source    | The name of the classification system.                                                             | --
+| ------- |  └Taxon     | Taxon and its sub-elements to indicate a taxon term or the hierarchical series of taxon terms that can be used to describe the learning resource. | --
+| ------- |    └Id      | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy. | --
+| ------- |    └Entry   | The textual label of the taxon.                                                                    | --
+| ------- | Description | Description of the learning object relative to the stated 9.1:Classification.                      | --
+| ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
+
 
 
 # Vocabulary recommendations
