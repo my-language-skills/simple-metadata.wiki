@@ -118,17 +118,17 @@ Use for any audio or sound recording.
 **Interactivity Level** Vocabulary Recommendations
 (Examples for different situations)
 * for Interactivity Type: Active:
- * Very Low: Test questions formatted for printing.
- * Low: Links provided with instructions for their exploration.
- * Medium: Online multiplechoice exercise providing feedback.
- * High: Dissection simulation with pre- and post-tests.
- * Very High: Immersive simulation for completing prescribed series of steps.
-* for Interactivity Type: Active:
- * Very Low: Essay formatted for printing.
- * Low: Video clip with play, pause, and replay controls.
- * Medium: Hypertext in which readers choose ending.
- * High: Dissection simulation without evaluation components.
- * Very High: Immersive environment for exploring remote location.
+  * **Very Low**: Test questions formatted for printing.
+  * **Low**: Links provided with instructions for their exploration.
+  * **Medium**: Online multiplechoice exercise providing feedback.
+  * **High**: Dissection simulation with pre- and post-tests.
+  * **Very High**: Immersive simulation for completing prescribed series of steps.
+* for Interactivity Type: Expositive:
+  * **Very Low**: Essay formatted for printing.
+  * **Low**: Video clip with play, pause, and replay controls.
+  * **Medium**: Hypertext in which readers choose ending.
+  * **High**: Dissection simulation without evaluation components.
+  * **Very High**: Immersive environment for exploring remote location.
 
 **Intended End User Role** Vocabulary Recommendations
 * **teacher**: A teacher is "one who or that which teaches or instructs; an instructor" (OED).
