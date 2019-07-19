@@ -271,20 +271,3 @@ This category describes where this learning object falls within a particular cla
 | ------- | Description | Description of the learning object relative to the stated 9.1:Classification. | --
 | ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
 
-| ------- | Purpose     | The purpose of classifying this learning object. | discipline, idea, prerequisite, educational objective, accessibility restrictions, educational level, skill level, security level, competency
-| ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term. | --
-| ------- |  └Source    | The name of the classification system. | --
-| ------- |  └Taxon     | Taxon and its sub-elements to indicate a taxon term or the hierarchical series of taxon terms that can be used to describe the learning resource. | --
-| ------- |    └Id      | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy. | --
-| ------- |    └Entry   | The textual label of the taxon. | --
-| ------- | Description | Description of the learning object relative to the stated 9.1:Classification. | --
-| ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
-
-| ------- | Purpose     | The purpose of classifying this learning object. | discipline, idea, prerequisite, educational objective, accessibility restrictions, educational level, skill level, security level, competency
-| ------- | Taxon Path  | Use this element aggregate to trace the path set out in a structured taxonomy for any given term. | --
-| ------- |  └Source    | The name of the classification system. | --
-| ------- |  └Taxon     | Taxon and its sub-elements to indicate a taxon term or the hierarchical series of taxon terms that can be used to describe the learning resource. | --
-| ------- |    └Id      | The identifier of the taxon, such as a number or letter combination provided by the source of the taxonomy. | --
-| ------- |    └Entry   | The textual label of the taxon. | --
-| ------- | Description | Description of the learning object relative to the stated 9.1:Classification. | --
-| ------- | Keyword     | Keywords and phrases descriptive of the learning object relative to the stated 9.1:Classification. | --
