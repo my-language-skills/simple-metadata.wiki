@@ -1,22 +1,26 @@
+_Schema.org descriptions with the link to schema are the current actiavated properties, the descriptions with no link are the future properties._
+
+
 # Metadata Properties relationships
+isBasedOnUrl; useRightsUrl
 
 
-## E - Educational
+tal vez https://schema.org/alignmentType vale para difficulty.
 
 Equivalences betwen each Key and the LRM, Schema, Lom and DC name.
 
 
-| Cod   | Field                  | LRMI                 | Schema.org     | LOM                  | DC
+| Cod   | Key                    | LRMI                 | Schema.org     | LOM                  | DC
 | ----- | ---------------------- | -------------------- | -------------- | -------------------- | --
-| E1-0  | Interactivity Type     | interactivityType    | --             | interactivityType    | --
-| E2-0  | Learning Resource Type | learningResourceType | --             | learningResourceType | DC.type
+| E1-0  | Interactivity Type     | interactivityType    | [interactivityType](https://schema.org/interactivityType)       | interactivityType    | --
+| E2-0  | Learning Resource Type | learningResourceType | [learningResourceType](https://schema.org/learningResourceType) | learningResourceType | DC.type
 | E3-0  | Interactivity Level    | --                   | --             | interactivityLevel   | --
 | E4-0  | Semantic Density       | --                   | --             | semanticDensity      | --
-| E5-0  | Intended End User Role | EducationalAudience  | --             | intendedEndUserRole  | --
-| E6-0  | Context                | educationalUse       | --             | context              | --
-| E7-0  | Typical Age Range      | typicalAgeRange      | --             | typicalAgeRange      | --
+| E5-0  | Intended End User Role | EducationalAudience  | [educationalRole](https://schema.org/educationalRole)           | intendedEndUserRole  | --
+| E6-0  | Context                | educationalUse       | [educationalUse](https://schema.org/educationalUse)             | context              | --
+| E7-0  | Typical Age Range      | typicalAgeRange      | [typicalAgeRange](https://schema.org/typicalAgeRange)           | typicalAgeRange      | --
 | E8-0  | Difficulty             | --                   | --             | difficulty           | --
-| E9-0  | Typical Learning Time  | timeRequired         | --             | typicalLearningTime  | --
+| E9-0  | Typical Learning Time  | timeRequired         | [timeRequired](https://schema.org/timeRequired)                 | typicalLearningTime  | --
 | E10-0 | Description            | --                   | -- description | description          | --
 | E11-0 | Language               | --                   | --             | language             | --
 | E12-0 | Cognitive Process      | --                   | --             | cognitiveProcess (ES)| --
@@ -24,10 +28,9 @@ Equivalences betwen each Key and the LRM, Schema, Lom and DC name.
 # Fields Definitions
 
 This category groups the general information that describes this resource as a whole.
-## Educational
 
-| Source  | Field                  | Definitions | --
-| ------- | ---------------------- | ----------- | --
+| Cod     | Key                    | Definitions | Values
+| ------- | ---------------------- | ----------- | ------
 | ------- | Interactivity Type     | Predominant mode of learning supported by this learning object. | active, expositive, mixed
 | ------- | Learning Resource Type | Specific kind of learning object. The most dominant kind shall be first. | exercise, diagram, figure, index, slide, problem statement, lecture, narrative text, table, graph, experiment, simulation, questionnaire, exam, self assessment (Spanish version have much more options)
 | ------- | Interactivity Level    | The degree of interactivity characterizing this learning object. Interactivity in this context refers to the degree to which the learner can influence the aspect or behavior of the learning object. | very low, low, medium, high, very high
@@ -44,7 +47,7 @@ This category groups the general information that describes this resource as a w
 
 # Vocabulary recommendations
 
-## Educational
+Key options Definitions
 
 **Interactivity Type** Vocabulary Recommendations
 * **active**: "Existing in action, working, effective, having practical operation or results" (OED).
