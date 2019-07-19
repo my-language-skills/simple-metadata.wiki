@@ -7,16 +7,16 @@ Simple Metadata just offer properties from WordPress core fields. If you woud li
 Post use the main class Article for the description of the Posts. It can be specified at Post Type box ussing the subclasses of Article:
 
 * Article *Activated by default*
-  * AdvertiserContentArticle
-  * NewsArticle (NO)
+  * Advertiser Content Article
+  * News Article (NO)
   * Report
-  * SatiricalArticle
-  * ScholartlyArticle (NO)
-  * SocialMediaPosting
-    * BlogPosting
-      * LiveBlogPosting
-    * DiscussionForumPosting
-  * TechArticle
+  * Satirical Article
+  * Scholartly Article (NO)
+  * Social Media Posting
+    * Blog Posting
+      * Live Blog Posting
+    * Discussion Forum Posting
+  * Tech Article
 
 ## Post properties
 
