@@ -147,7 +147,7 @@ Use for any audio or sound recording.
 * **Yes**/**No**: If the use of the content requires payment or not.
 
 **Copyright and Other Restrictions** Vocabulary Recommendations
-**Yes, No (automatic)**: Whether copyright or other restrictions apply to the use of this learning object.
+* **Yes, No (automatic)**: Whether copyright or other restrictions apply to the use of this learning object.
 
 **Description** Vocabulary Recommendations
 * **C**: This license forbid others distribute, remix, tweak, and build upon your work, without the consent of the author. 
