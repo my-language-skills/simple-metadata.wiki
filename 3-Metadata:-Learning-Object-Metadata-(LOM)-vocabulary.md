@@ -143,6 +143,23 @@ Use for any audio or sound recording.
 
 ## Rights
 
+**Cost** Vocabulary Recommendations
+* **Yes**/**No**: If the use of the content requires payment or not.
+
+**Copyright and Other Restrictions** Vocabulary Recommendations
+**Yes, No (automatic)**: Whether copyright or other restrictions apply to the use of this learning object.
+
+**Description** Vocabulary Recommendations
+* **C**: This license forbid others distribute, remix, tweak, and build upon your work, without the consent of the author. 
+* **CC-BY**: This license lets others distribute, remix, tweak, and build upon your work, even commercially, as long as they credit you for the original creation. 
+* **CC-BY-SA**: This license lets others remix, tweak, and build upon your work even for commercial purposes, as long as they credit you and license their new creations under the identical terms.
+* **CC-BY-NC**: This license lets others remix, tweak, and build upon your work non-commercially, and although their new works must also acknowledge you and be non-commercial, they don’t have to license their derivative works on the same terms. 
+* **CC-BY-NC-SA**: This license lets others remix, tweak, and build upon your work non-commercially, as long as they credit you and license their new creations under the identical terms. 
+* **CC-BY-ND**: This license lets others reuse the work for any purpose, including commercially; however, it cannot be shared with others in adapted form, and credit must be provided to you. 
+* **CC-BY-NC-ND**: This license is the most restrictive of our six main licenses, only allowing others to download your works and share them with others as long as they credit you, but they can’t change them in any way or use them commercially. 
+
+## Relation
+
 **Kind** Vocabulary Recommendations
 * **isversionof**: The described resource is a version, edition, or adaptation of the referenced resource. Changes in version imply substantive changes in content rather than differences in format.
 * **hasversion**: The described resource has a version, edition, or adaptation—namely, the referenced resource.
