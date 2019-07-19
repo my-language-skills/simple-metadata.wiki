@@ -24,55 +24,22 @@ Equivalences betwen each Key and the LRM, Schema, Lom and DC name.
 # Fields Definitions
 
 This category groups the general information that describes this resource as a whole.
+## Educational
 
-| Cod    | Key                    | Definitions                                                                                                            | Values
-| --     | ---------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------
-| A1-1   | Identifier: URI        | Provide a name for the identification scheme and a unique value to identify the resource.                              | --
-| A1.1-1 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. | `URI`
-| A1.2-1 |  └Entry                | Provide the actual value of the URN or identifier as derived from any specified identification scheme.                 | --
-| A1-2   | Identifier: ISSN       | Provide a name for the identification scheme and a unique value to identify the resource.                              | --
-| A1.1-2 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. | `ISSN`
-| A1.2-2 |  └Entry                | Provide the actual value of the ISSN.                                                                                  | --
-| A1-3   | Identifier: ISBN       | Provide a name for the identification scheme and a unique value to identify the resource.                              | --
-| A1.1-3 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. | `ISBN`
-| A1.2-3 |  └Entry                | Provide the actual value of the ISBN.                                                                                  | --
-| A1-4 | Identifier: eBook ISBN   | Provide a name for the identification scheme and a unique value to identify the resource.                              | --
-| A1.1-4 |  └Catalog              | Use the common abbreviation or the standard name for the identification scheme that is used to reference the resource. | `ISBN`
-| A1.2-4 |  └Entry                | Provide the actual value of the URN or identifier as derived from any specified identification scheme.                 | --
-| A2-0   | Title                  | Name given to this resource.                                                                                           | -- | [Text](https://schema.org/Text)
-| A3-0   | Alternative title      | A secondary title of the resource.                                                                                     | --
-| A4-0   | Headline               | --                                                                                                                     | -- | [Text](https://schema.org/Text)
-| A5-0   | Alternative Headline   | --                                                                                                                     | --
-| A6-0   | Language               | Language or languages used within the resource to communicate to the intended user.                                    | ISO 639 | Text](https://schema.org/Text)
-| A7-0   | About                  | --                                                                                                                     | -- | [Text](https://schema.org/Text)
-| A8-0   | Description            | Provide a neutral and concise yet thorough description of the resource.                                                | --
-| A9-0   | Category               | --                                                                                                                     | --
-| A10-0  | Tag                    | Use the most specific terms that are descriptive of the subject covered by the resource.                               | -- | [Text](https://schema.org/Text)
-| A11-0  | Genre                  | --                                                                                                                     | --
-| A12.1  | Coverage: place        | Indicate the areas, regions, and/or jurisdictions covered by the content of the resource.                              | --
-| A12.2  | Coverage: time         | Indicate the time period covered by the content of the resource.                                                       | --
-| A13-0  | Structure              | Indicate the way in which the resource is logically related to other resources to form an aggregate or composite resource. | atomic, collection, networked, hierarchical, linear
-| A14-0  | Aggregation Level      | Indicate the number of times that the resource or its component parts can be decomposed into still smaller components. | 1, 2, 3, 4
-| A15-0  | Family Friendly        | Indicates if the content is family friendly                                                                            | Yes or Not
-| A16-0  | Publishing Principles  | Provie a document describing the editorial principles that relate to the activities as a publisher.                    | --
-| A17-0  | Publisher              | --                                                                                                                     | -- | [URL](https://schema.org/URL) - [Text](https://schema.org/Text) or [Organization](https://schema.org/Organization)*
-| A18-0  | Author Organization    | --                                                                                                                     | --
-| A19-0  | Last reviewed          | --                                                                                                                     | -- | [Date](https://schema.org/Date)
-| A20-0  | Reviewed by            | --                                                                                                                     | -- | [Person](https://schema.org/Person)
-| A21-0  | Author                 | --                                                                                                                     | -- | [Person](https://schema.org/Person)
-| A22-0  | Author last editor     | --                                                                                                                     | -- | [Person](https://schema.org/Person)
-| A23-0  | Editor                 | --                                                                                                                     | -- | [Person](https://schema.org/Person)
-| A24-0  | Date Created           | --                                                                                                                     | -- | [Date](https://schema.org/Date
-| A25-0  | Dated Published        | --                                                                                                                     | -- | [Date](https://schema.org/Date
-| A26-0  | Date Modified          | --                                                                                                                     | -- | [Date](https://schema.org/Date
-| A27-0  | Order                  | The position of the resource in a series or sequence of resources.                                                     | --
-| A28-0  | Primary image of page  | --                                                                                                                     | -- | [ImageObject](https://schema.org/ImageObject)
-| A29-0  | Thumbnail              | A thumbnail image relevant to the resource.                                                                            | -- | [URL](https://schema.org/URL)
-| A30-0  | Image                  | An image of the resource.                                                                                              | -- | [URL](https://schema.org/URL) or [ImageObject](https://schema.org/ImageObject)
-| A31-0  | Content                | The actual body of the resource.                                                                                       | -- | [Text](https://schema.org/Text)
-| A32-0  | Section                | --                                                                                                                     | -- | [Text](https://schema.org/Text)
-| A33-0  | Word Count             | --                                                                                                                     | -- | [Integer](https://schema.org/Integer)
-| A34-0  | URL                    | The URL of the page.                                                                                                   | -- | [URL](https://schema.org/URL)
+| Source  | Field                  | Definitions | --
+| ------- | ---------------------- | ----------- | --
+| ------- | Interactivity Type     | Predominant mode of learning supported by this learning object. | active, expositive, mixed
+| ------- | Learning Resource Type | Specific kind of learning object. The most dominant kind shall be first. | exercise, diagram, figure, index, slide, problem statement, lecture, narrative text, table, graph, experiment, simulation, questionnaire, exam, self assessment (Spanish version have much more options)
+| ------- | Interactivity Level    | The degree of interactivity characterizing this learning object. Interactivity in this context refers to the degree to which the learner can influence the aspect or behavior of the learning object. | very low, low, medium, high, very high
+| ------- | Semantic Density       | The degree of conciseness of a learning object. The semantic density of a learning object may be estimated in terms of its size, span, or—in the case of self-timed resources such as audio or video— duration. | very low, low, medium, high, very high (NO UTILIZAR)
+| ------- | Intended End User Role | Principal user(s) for which this learning object was designed, most dominant first. | learner, author, teacher, manager (Spanish version have much more options)
+| ------- | Context                | The principal environment within which the learning and use of this learning object is intended to take place. | school, higher education, training, other
+| ------- | Typical Age Range      | Age of the typical intended user. This data element shall refer to developmental age, if that would be different from chronological age. | --
+| ------- | Difficulty             | How hard it is to work with or through this learning object for the typical intended target audience. | very easy, easy, medium, difficult, very difficult
+| ------- | Typical Learning Time  | Approximate or typical time it takes to work with or through this learning object for the typical intended target audience. | --
+| ------- | Description            | Comments on how this learning object is to be used. | --
+| ------- | Language               | The human language used by the typical intended user of this learning object. | ISO 639
+| ------- | Cognitive Process      | -- | (Spanish version have options)
 
 * Tag: Use a separate tag element for each term or phrase, avoiding lengthy phrases.
 * Publisher: If a SEO plugin is activated, it uses the Organization value.
