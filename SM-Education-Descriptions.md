@@ -29,20 +29,20 @@ Equivalences betwen each Key and the LRM, Schema, Lom and DC name.
 
 This category groups the general information that describes this resource as a whole.
 
-| Cod     | Key                    | Definitions | Values
-| ------- | ---------------------- | ----------- | ------
-| ------- | Interactivity Type     | Predominant mode of learning supported by this learning object. | active, expositive, mixed
-| ------- | Learning Resource Type | Specific kind of learning object. The most dominant kind shall be first. | exercise, diagram, figure, index, slide, problem statement, lecture, narrative text, table, graph, experiment, simulation, questionnaire, exam, self assessment (Spanish version have much more options)
-| ------- | Interactivity Level    | The degree of interactivity characterizing this learning object. Interactivity in this context refers to the degree to which the learner can influence the aspect or behavior of the learning object. | very low, low, medium, high, very high
+| Cod     | Key                    | Definitions                                                                                                                              | Values
+| ------- | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------
+| ------- | Interactivity Type     | Predominant mode of learning supported by this learning object.                                                           -              | active, expositive, mixed
+| ------- | Learning Resource Type | Specific kind of learning object. The most dominant kind shall be first.                                                                 | exercise, diagram, figure, index, slide, problem statement, lecture, narrative text, table, graph, experiment, simulation, questionnaire, exam, self assessment (Spanish version have much more options)
+| ------- | Interactivity Level    | The degree of interactivity characterizing this learning object. Interactivity in this context refers to the degree to which the learner can influence the aspect or behavior of the learning object.           | very low, low, medium, high, very high
 | ------- | Semantic Density       | The degree of conciseness of a learning object. The semantic density of a learning object may be estimated in terms of its size, span, or—in the case of self-timed resources such as audio or video— duration. | very low, low, medium, high, very high (NO UTILIZAR)
-| ------- | Intended End User Role | Principal user(s) for which this learning object was designed, most dominant first. | learner, author, teacher, manager (Spanish version have much more options)
-| ------- | Context                | The principal environment within which the learning and use of this learning object is intended to take place. | school, higher education, training, other
+| ------- | Intended End User Role | Principal user(s) for which this learning object was designed, most dominant first.                                                      | learner, author, teacher, manager (Spanish version have much more options)
+| ------- | Context                | The principal environment within which the learning and use of this learning object is intended to take place.                           | school, higher education, training, other
 | ------- | Typical Age Range      | Age of the typical intended user. This data element shall refer to developmental age, if that would be different from chronological age. | --
-| ------- | Difficulty             | How hard it is to work with or through this learning object for the typical intended target audience. | very easy, easy, medium, difficult, very difficult
-| ------- | Typical Learning Time  | Approximate or typical time it takes to work with or through this learning object for the typical intended target audience. | --
-| ------- | Description            | Comments on how this learning object is to be used. | --
-| ------- | Language               | The human language used by the typical intended user of this learning object. | ISO 639
-| ------- | Cognitive Process      | -- | (Spanish version have options)
+| ------- | Difficulty             | How hard it is to work with or through this learning object for the typical intended target audience.                                    | very easy, easy, medium, difficult, very difficult
+| ------- | Typical Learning Time  | Approximate or typical time it takes to work with or through this learning object for the typical intended target audience.              | --
+| ------- | Description            | Comments on how this learning object is to be used.                                                                                      | --
+| ------- | Language               | The human language used by the typical intended user of this learning object.                                                            | ISO 639
+| ------- | Cognitive Process      | --                                                                                                                                       | (Spanish version have options)
 
 
 # Vocabulary recommendations
